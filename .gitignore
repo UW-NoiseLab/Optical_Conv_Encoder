@@ -1,0 +1,11 @@
+*data/
+*cache*/
+*output*/
+logs/
+psf_inspect/
+visulizer_imgs/
+psf_inspect/
+npzviewer/
+sweep_lambda_visulize/
+nohup.out
+sweep_snr_visulize/
